@@ -57,6 +57,10 @@ All money is **USD billions** (float). Dates are `YYYY-MM` or `YYYY-MM-DD` strin
 - Seed: `backend/data/trends.json` (built by `pipeline/build_trends_seed.py`), loaded by `start.sh` via `import_trends --if-empty`. Weekly updates come from the "Venture GP Atlas Weekly" scheduled task (Fridays), which exports, edits and re-imports.
 - Frontend: `pages/Trends.tsx` (tab `#trends`, drawer `#th-<id>`).
 
+## Cycle (bubble check)
+- Tab `#cycle` (`pages/Cycle.tsx`): static, researched content in `frontend/src/data/cycle.json` (verdict + froth meter, gauges, 2000/2021/2026 comparison, valuation tape, public sell-off, history, market structure, GP views, scenarios/prognosis, early GPs + themes, playbook, signposts, sources). Figures carry HARD / REPORTED / ESTIMATE labels; never invent.
+- PDF briefing `frontend/public/cycle-briefing.pdf` (served at `/cycle-briefing.pdf` via WHITENOISE_ROOT) is rendered from the same JSON (HTML → Chromium PDF). Regenerate both together when updating.
+
 ## Conventions
 - All data endpoints require JWT (`IsAuthenticated`). Import/export require `X-Import-Token` or staff.
 - Frontend loads the full manager + company lists once into Zustand; detail drawers fetch via React Query. Hash routes: `#managers`, `#companies`, `#gp-<id>`, `#co-<id>`.

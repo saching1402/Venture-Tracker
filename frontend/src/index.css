@@ -717,3 +717,35 @@ tbody tr:hover td{background:#f8f9fc}
 .pf-named-row{display:flex;gap:9px;align-items:flex-start;font-size:12.5px}
 .pf-named-row.click{cursor:pointer}
 .pf-named-row.click:hover b{text-decoration:underline}
+
+/* ── Cycle tab ── */
+.cy-nav{display:flex;flex-wrap:wrap;gap:6px}
+.cy-meter{margin-top:14px;max-width:520px}
+.cy-meter-bar{position:relative;height:10px;border-radius:6px;background:linear-gradient(90deg,#2f7d4f 0%,#c9a262 45%,#d9822b 70%,#c0392b 100%)}
+.cy-meter-bar span{position:absolute;top:-5px;width:4px;height:20px;background:#fff;border-radius:2px;box-shadow:0 0 0 2px var(--navy);transform:translateX(-2px)}
+.cy-meter-ax{display:flex;justify-content:space-between;font-size:10.5px;color:rgba(255,255,255,.7);margin-top:5px}
+.cy-ol{margin:6px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:13px;line-height:1.45}
+.cy-read{display:inline-block;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;padding:2px 7px;border-radius:4px;white-space:nowrap}
+.cy-hot{background:#fbe3e1;color:#a32a1f}.cy-warm{background:#fdecd6;color:#8a4b0c}.cy-ok{background:#e3f1e8;color:#1f6b3d}.cy-cool{background:#e2ebf7;color:#1e4b8a}
+.cy-tbl td{vertical-align:top}.cy-tbl td.sub,.cy-tbl .sub{font-size:12px;line-height:1.4}
+.cy-2col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.cy-tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--gold);display:flex;flex-direction:column;gap:7px}
+.cy-tl li{padding-left:10px;font-size:12.5px;line-height:1.4}.cy-tl li span{display:block;font-family:var(--f-mono);font-size:10.5px;color:var(--muted)}
+.cy-ul li{font-size:13px;line-height:1.5;margin-bottom:5px;padding-left:12px;position:relative}.cy-ul li::before{content:'';position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.cy-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.cy-card{border:1px solid var(--border);border-radius:10px;padding:12px 14px;background:var(--surface);font-size:13px;line-height:1.5;position:relative}
+.cy-card p{margin:6px 0}.cy-card-hd{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.cy-dd{font-family:var(--f-mono);font-size:12px;color:var(--red,#c0392b);font-weight:600}
+.cy-lesson{border-top:1px dashed var(--border);padding-top:6px}
+.cy-odds{font-family:var(--f-mono);font-size:12px;font-weight:700;color:var(--navy);background:var(--gold-bg);padding:1px 7px;border-radius:4px}
+.cy-case{border-radius:10px;padding:12px 14px}.cy-bull{background:#eef6f0}.cy-bear{background:#fbefee}
+.cy-hype{font-size:10px;font-weight:700;text-transform:uppercase;padding:2px 7px;border-radius:4px}
+.cy-h-early{background:#e3f1e8;color:#1f6b3d}.cy-h-mid{background:#fdecd6;color:#8a4b0c}.cy-h-late{background:#fbe3e1;color:#a32a1f}
+.cy-num{position:absolute;top:10px;right:12px;font-family:var(--f-display);font-size:20px;color:var(--gold)}
+.cy-src{columns:2;column-gap:24px;font-size:12px}.cy-src li{break-inside:avoid;margin-bottom:4px}
+section[id^=cy-],div[id^=cy-]{scroll-margin-top:12px}
+@media(max-width:760px){.cy-2col{grid-template-columns:1fr}.cy-src{columns:1}}
+.cy-tbl td{white-space:normal;min-width:90px}
+.cy-tbl td:first-child{min-width:140px}
+.cy-tbl th{cursor:default}
+@media(min-width:900px){.cy-tbl{table-layout:auto}}

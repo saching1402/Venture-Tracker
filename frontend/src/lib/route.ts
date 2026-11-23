@@ -1,12 +1,13 @@
 /** Hash routing — #managers, #companies, #shortlist, #gp-<id>, #co-<id>, #inv-<id>, #sl-<id> — so views are linkable. */
 import { useEffect, useState } from 'react'
 
-export type View = 'managers' | 'companies' | 'shortlist' | 'trends' | 'track' | 'rounds' | 'overlap' | 'watchlist' | 'changes' | 'method'
+export type View = 'managers' | 'companies' | 'shortlist' | 'trends' | 'cycle' | 'track' | 'rounds' | 'overlap' | 'watchlist' | 'changes' | 'method'
 export const VIEWS: { id: View; label: string }[] = [
   { id: 'managers', label: 'Managers' },
   { id: 'companies', label: 'Companies' },
   { id: 'shortlist', label: 'Shortlisted' },
   { id: 'trends', label: 'Trends' },
+  { id: 'cycle', label: 'Cycle' },
   { id: 'track', label: 'Track Record' },
   { id: 'rounds', label: 'Recent Rounds' },
   { id: 'overlap', label: 'Overlap & Focus' },

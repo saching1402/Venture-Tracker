@@ -16,10 +16,11 @@ import Rounds from '../../pages/Rounds'
 import Watchlist from '../../pages/Watchlist'
 import TrackRecord, { InvestmentDrawer } from '../../pages/TrackRecord'
 import Shortlist, { ShortlistDrawer } from '../../pages/Shortlist'
+import Cycle from '../../pages/Cycle'
 import Trends, { MapCoModal, ThemeDrawer } from '../../pages/Trends'
 import { ResearchTray } from '../Research'
 
-const PAGES = { managers: Managers, companies: Companies, shortlist: Shortlist, trends: Trends, track: TrackRecord, rounds: Rounds, overlap: Overlap, watchlist: Watchlist, changes: Changes, method: Method }
+const PAGES = { managers: Managers, companies: Companies, shortlist: Shortlist, trends: Trends, cycle: Cycle, track: TrackRecord, rounds: Rounds, overlap: Overlap, watchlist: Watchlist, changes: Changes, method: Method }
 
 function Splash({ children }: { children: React.ReactNode }) {
   return (

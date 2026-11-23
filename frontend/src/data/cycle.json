@@ -1,0 +1,1641 @@
+{
+ "as_of": "24 Nov 2026",
+ "pdf": "/cycle-briefing.pdf",
+ "verdict": {
+  "label": "Two-speed market: bubble pockets, not a 2021-wide bubble",
+  "score": 66,
+  "headline": "You are reading it partly right. This is not 2021 everywhere, but parts of AI are priced like 2021, or worse.",
+  "summary": "The leaders' revenue is real and audited, which 2021 and 2000 never had. Anthropic's S-1 shows revenue going from $386M (FY24) to $16.3bn in H1 2026, and it listed at roughly 22x annualised revenue, not 100x. The froth sits in three places: pre-product 'neolabs' and $100M+ seeds, AI applications at 30-100x ARR, and debt-funded compute. Outside AI, venture is still in its post-2021 hangover and is cheap. The public sell-off (Nasdaq about −13%, Nvidia about −29%, CoreWeave about −65% from highs) is hitting through credit, rates and IPO pricing. That is how a reset reaches private marks, typically 6-18 months later.",
+  "one_liner": [
+   "Bubble pockets: pre-product labs ($5-40bn with little or no revenue), robotics foundation models (Skild about 470x revenue), late-stage AI apps (Cognition about 53x ARR), and the debt stack under compute (Oracle CDS record, CoreWeave bonds at 15-16%).",
+   "Not a bubble: the frontier leaders' revenue. Anthropic grew about 14x YoY in H1 2026, has 1,900+ customers paying $1M+ and is near operating breakeven. Public tech trades at about half its dot-com valuation (PEG 1-3x vs 4-8x).",
+   "Cheap: non-AI venture, 2021-vintage secondaries (about 59% discount) and emerging managers (211 first/emerging funds closed vs 927 in 2022). This is where a 2022-style entry point already exists.",
+   "Most likely path: a selective reset in 2027. Leaders keep compounding; non-leaders face flat or structured rounds, acquihires and shutdowns, as in 2023-24.",
+   "Your edge: buy themes before the mega-rounds arrive, at $12-35M seed posts, through specialist seed managers and co-invest rights. Don't chase today's AI tape at 6.6x the non-AI late-stage price."
+  ]
+ },
+ "kpis": [
+  {
+   "label": "Anthropic IPO",
+   "value": "$83 → $97.17",
+   "sub": "+17% day 1 on a down tape; about $1.5tn at IPO price; $81.3bn raised (record)"
+  },
+  {
+   "label": "US VC, 9M 2026",
+   "value": "$515.8bn",
+   "sub": "about 44% above any full year; 82.7% to AI (PitchBook-NVCA)"
+  },
+  {
+   "label": "Nasdaq from 6 Oct record",
+   "value": "≈ −13.5%",
+   "sub": "S&P −8.2%, Nvidia −29% (to 10 Nov), CoreWeave about −65%"
+  },
+  {
+   "label": "Median seed valuation 2026",
+   "value": "$19.7M",
+   "sub": "Carta; +84% vs 2021. Middle half of seeds $12-35M post"
+  },
+  {
+   "label": "Series D+ AI premium",
+   "value": "6.6x",
+   "sub": "AI late-stage pre-money vs non-AI (PitchBook Q2 2026)"
+  }
+ ],
+ "gauges": [
+  {
+   "indicator": "Revenue behind the leaders",
+   "now": "Anthropic revenue $386M (FY24) → $4.6bn (FY25) → $16.3bn (H1 2026); Q3 $17bn. Adjusted operating margin +10%",
+   "then": "2000: most dot-coms had little revenue. 2021: real SaaS revenue, priced at about 27x NTM at the peak",
+   "read": "ok",
+   "note": "The core is real. The question is durability of growth (Q3 slowed to +47% QoQ), not existence.",
+   "source": {
+    "label": "Anthropic S-1 analysis (HackerNoon)",
+    "url": "https://hackernoon.com/anthropics-s-1-shows-$163b-in-half-year-revenue-a-900percent-nrr-and-an-$807b-loss-that-mostly-isnt"
+   }
+  },
+  {
+   "indicator": "Leaders' multiple",
+   "now": "Anthropic about 22x annualised Q3 revenue at IPO; OpenAI about 21x ($852bn on $40bn annualised Q3)",
+   "then": "Cloud index peak about 27x NTM (early 2021); Cisco 148x earnings (2000)",
+   "read": "warm",
+   "note": "Rich, but for 3-14x growth. A slowdown to 50-100% growth would make 20x expensive fast.",
+   "source": {
+    "label": "Nasdaq / Motley Fool on ANT",
+    "url": "https://www.nasdaq.com/articles/why-anthropic-stock-and-down-today"
+   }
+  },
+  {
+   "indicator": "Pre-product mega-seeds",
+   "now": "27 seeds above $100M since 2025; 29 neolabs raised about $23bn, fewer than 35% have shipped. SSI $32bn, Thinking Machines talks at $40bn pre",
+   "then": "2021: a few celebrity seeds at $100M+. 2000: pre-revenue IPOs",
+   "read": "hot",
+   "note": "Option value priced as certainty. Most will need a $100bn+ outcome to return the round.",
+   "source": {
+    "label": "Dealroom: 29 neolabs",
+    "url": "https://dealroom.co/news/163490-29-ai-neolabs-have-raised-23b-most-have-nothing-to-sell/"
+   }
+  },
+  {
+   "indicator": "AI application multiples",
+   "now": "20-55x ARR (Cursor about 23x, Lovable 22x, Harvey about 39x, Cognition about 53x); Sierra and Decagon cited near 100-130x",
+   "then": "2021 cloud peak about 27x NTM; fell to about 4.8x by Nov 2022",
+   "read": "hot",
+   "note": "Same multiples as the 2021 peak, but on 45-55% gross margins (vs 75-80% SaaS) and shorter-dated retention.",
+   "source": {
+    "label": "Tunguz: AI ARR multiples",
+    "url": "https://tomtunguz.com/ai-harness-arr-multiples/"
+   }
+  },
+  {
+   "indicator": "Revenue quality",
+   "now": "AI-product gross margin 45% (2025), 53% (2026E). Median AI-native GRR 40%, NRR 48% (ChartMogul); top-quartile ICONIQ cohort GRR 90%",
+   "then": "SaaS: gross margin 75-80%, median NRR about 82%",
+   "read": "warm",
+   "note": "Top decile is excellent; the median is fragile. Underwrite the median, not the best case.",
+   "source": {
+    "label": "ChartMogul: AI churn wave",
+    "url": "https://chartmogul.com/reports/saas-retention-the-ai-churn-wave/"
+   }
+  },
+  {
+   "indicator": "Concentration of capital",
+   "now": "$100M+ rounds = 87.5% of H1 US dollars; 27 companies took about one-third of Q3 global capital; a16z, Thrive and Founders Fund took 48% of H1 fund dollars",
+   "then": "2021: broad froth across 17,054 US deals and 909+ unicorns",
+   "read": "hot",
+   "note": "A narrow momentum bubble at the top, not a broad one. Narrow bubbles deflate through a few names.",
+   "source": {
+    "label": "PitchBook-NVCA Q2 2026",
+    "url": "https://pitchbook.brightspotcdn.com/0d/6f/a177ca2443a1a687153e0346a4f5/q2-2026-pitchbook-nvca-venture-monitor.pdf"
+   }
+  },
+  {
+   "indicator": "Early-stage pricing",
+   "now": "Seed median $19.7M; Series A $63.3M (Carta). PitchBook: Series A-C at 83-95% of 2021 levels",
+   "then": "2021 seed median about $10.7M (implied by Carta's +84%)",
+   "read": "warm",
+   "note": "Seed is pricey but sane in the middle of the range ($12-35M). The jump comes at Series A for AI and hardware.",
+   "source": {
+    "label": "Carta Q3 2026",
+    "url": "https://carta.com/data/state-of-private-markets-q3-2026-full-report/"
+   }
+  },
+  {
+   "indicator": "Capex vs AI revenue",
+   "now": "Big-4 capex about $725-733bn in 2026 (+77-79%). Cahn: about $1.5tn of infrastructure needs about $3tn of revenue. Capex/revenue about 6-7x",
+   "then": "Telecom fibre about 4x; 1870s railroads about 2x",
+   "read": "hot",
+   "note": "The single biggest bubble signal. It is funded by incumbents' cash flow, but the share funded by debt is rising.",
+   "source": {
+    "label": "Cahn via TechCrunch",
+    "url": "https://techcrunch.com/2026/07/09/can-ai-answer-the-3-trillion-question/"
+   }
+  },
+  {
+   "indicator": "Debt in the AI stack",
+   "now": ">$330bn of US high-grade AI issuance YTD; tech IG spread 108bp (76bp end-2025); Oracle 5y CDS record 288bp; CoreWeave bonds at 15-16% yield",
+   "then": "2000: carrier debt and vendor financing (Lucent, Nortel), then the WorldCom and Global Crossing bankruptcies",
+   "read": "hot",
+   "note": "This is how 2000 actually broke. Watch credit, not equity, for the turn.",
+   "source": {
+    "label": "Bloomberg via The Star",
+    "url": "https://www.thestar.com.my/business/business-news/2026/11/04/ai-sparks-new-wave-of-big-tech-bond-sales"
+   }
+  },
+  {
+   "indicator": "Public-market valuations",
+   "now": "US tech about half its dot-com valuation; PEG 1-3x; 2025 gains mostly from earnings",
+   "then": "2000: Nasdaq P/E about 190; PEG 4-8x",
+   "read": "ok",
+   "note": "The listed core is not 2000. A 10-20% correction, not a 78% collapse, is the base case for public leaders.",
+   "source": {
+    "label": "JPM Cembalest, Smothering Heights",
+    "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/smothering-heights-amv.pdf"
+   }
+  },
+  {
+   "indicator": "Rates",
+   "now": "10-year above 5% (5.30% in Oct); PPI 6.5% y/y; December Fed hike priced",
+   "then": "2021: about 0%; the 2022 hikes triggered the unwind",
+   "read": "hot",
+   "note": "Rising rates are the classic trigger. Long-duration private marks are the most exposed.",
+   "source": {
+    "label": "AP market wraps, Nov 2026",
+    "url": ""
+   }
+  },
+  {
+   "indicator": "Down rounds",
+   "now": "13% of Q3 2026 rounds, the lowest in 4 years; but 32% of Series A are bridges",
+   "then": "2021: 5% (peak froth); 2023: 19%; 2024: 20%",
+   "read": "warm",
+   "note": "Down rounds are a lagging indicator: they bottom near peaks. A rise above 20% would confirm a reset.",
+   "source": {
+    "label": "Carta Q3 2026",
+    "url": "https://carta.com/data/state-of-private-markets-q3-2026-full-report/"
+   }
+  },
+  {
+   "indicator": "2021-vintage secondaries",
+   "now": "Forge: 59% discount to last round for 2021-vintage names, 54% for 2022, 0% for 2026",
+   "then": "—",
+   "read": "cool",
+   "note": "Here the 2022-style bargain already exists: proven companies at less than half their last price.",
+   "source": {
+    "label": "TNW on PitchBook Q2",
+    "url": "https://thenextweb.com/news/pitchbook-q2-2026-megadeals-87-percent-us-venture-vintage-discount"
+   }
+  },
+  {
+   "indicator": "Emerging managers",
+   "now": "211 emerging firms closed funds in 2026 YTD (927 in 2022); first-time funds $4.9bn",
+   "then": "2021-22: a record number of new managers",
+   "read": "cool",
+   "note": "Less competition for the cheapest deals. A good time to build a seed-manager programme.",
+   "source": {
+    "label": "SiliconANGLE on PitchBook Q3",
+    "url": "https://siliconangle.com/?p=849755"
+   }
+  }
+ ],
+ "compare": [
+  {
+   "dimension": "What was priced",
+   "y2000": "Internet traffic forecasts (doubling every 100 days); eyeballs",
+   "y2021": "Every software company at peak cloud multiples; zero rates",
+   "y2026": "AI revenue that is real and compounding, plus option value in labs, robotics and compute",
+   "read": "warm"
+  },
+  {
+   "dimension": "Valuation multiples",
+   "y2000": "Nasdaq P/E about 190; Cisco 148x, AOL-TW 217x",
+   "y2021": "Cloud EV/NTM revenue about 27x peak; seed $10-11M median",
+   "y2026": "Leaders about 20-22x revenue; AI apps 20-55x+ ARR; labs n/m; seed $19.7M",
+   "read": "warm"
+  },
+  {
+   "dimension": "Revenue backing",
+   "y2000": "Thin; demand forecasts about 10x too high",
+   "y2021": "Real SaaS revenue, 75-80% gross margins",
+   "y2026": "Fastest revenue ramps on record (OpenAI + Anthropic about $30bn → about $105bn run-rate in about 8 months), at 40-55% gross margins",
+   "read": "ok"
+  },
+  {
+   "dimension": "Who pays for the build",
+   "y2000": "Debt-funded carriers, vendor financing, IPOs",
+   "y2021": "Zero-rate equity, crossover and 'tourist' capital ($253bn non-traditional)",
+   "y2026": "Mostly hyperscaler cash flow (60% of operating cash flow), moving to bonds, SPVs and private credit; circular vendor deals (Nvidia ↔ OpenAI)",
+   "read": "hot"
+  },
+  {
+   "dimension": "Rates",
+   "y2000": "Fed funds about 6.5% (general history)",
+   "y2021": "About 0% until 2022 hikes",
+   "y2026": "10-year above 5%, Fed hike priced",
+   "read": "hot"
+  },
+  {
+   "dimension": "Breadth",
+   "y2000": "Everything '.com'",
+   "y2021": "Everything venture: 17,054 US deals, 909+ unicorns",
+   "y2026": "Narrow: AI is 83% of US VC dollars; non-AI is still repricing (Airtable sold at $1.3bn vs $11.7bn peak)",
+   "read": "warm"
+  },
+  {
+   "dimension": "Exit window",
+   "y2000": "Wide open until March 2000",
+   "y2021": "Wide open (88% of exit value via IPO, SPACs)",
+   "y2026": "Open for leaders only (SpaceX, Anthropic); Oura, SB Energy, Firmus and others pulled; OpenAI pushed to 2027",
+   "read": "warm"
+  },
+  {
+   "dimension": "Asset life of the build-out",
+   "y2000": "Fibre lasted decades; about 97.5% dark in 2002, later reused cheaply",
+   "y2021": "Software (no physical overbuild)",
+   "y2026": "GPUs: 2-3 year economic life, booked at 5-6 years; H100 rents −26% in a year",
+   "read": "hot"
+  },
+  {
+   "dimension": "Outcome",
+   "y2000": "Nasdaq −78%; 15 years to recover; 1999-2001 VC vintages 0.89-1.00x TVPI",
+   "y2021": "Nasdaq −35%; cloud multiples −80%; 2021 funds: only 25% have any DPI",
+   "y2026": "Open. Most likely a selective reset (see scenarios)",
+   "read": "warm"
+  }
+ ],
+ "valuations": [
+  {
+   "company": "Anthropic",
+   "round": "Series G ($30bn)",
+   "date": "Feb 2026",
+   "post_money": "$380bn",
+   "revenue": "$14bn run-rate",
+   "multiple": "about 27x",
+   "label": "HARD",
+   "source": {
+    "label": "Anthropic",
+    "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation"
+   }
+  },
+  {
+   "company": "Anthropic",
+   "round": "Series H ($65bn)",
+   "date": "May 2026",
+   "post_money": "$965bn",
+   "revenue": ">$47bn run-rate",
+   "multiple": "about 20x",
+   "label": "REPORTED",
+   "source": {
+    "label": "TechCrunch",
+    "url": "https://techcrunch.com/2026/05/28/anthropic-raises-65-billion-nears-1t-valuation-ahead-of-ipo/"
+   }
+  },
+  {
+   "company": "Anthropic",
+   "round": "IPO at $83",
+   "date": "18 Nov 2026",
+   "post_money": "about $1.5tn (FD)",
+   "revenue": "Q3 $17bn (about $68bn annualised)",
+   "multiple": "about 22x",
+   "label": "REPORTED",
+   "source": {
+    "label": "Al Jazeera / Reuters",
+    "url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo"
+   }
+  },
+  {
+   "company": "OpenAI",
+   "round": "$122bn round",
+   "date": "Mar 2026",
+   "post_money": "$852bn",
+   "revenue": "Q3 $10bn (about $40bn annualised); Q2 operating loss $12.3bn",
+   "multiple": "about 21x",
+   "label": "REPORTED",
+   "source": {
+    "label": "Bloomberg Tax",
+    "url": "https://news.bloombergtax.com/private-equity/openai-third-quarter-revenue-soars-nearly-50-to-10-billion"
+   }
+  },
+  {
+   "company": "Cursor (Anysphere)",
+   "round": "Acquired by SpaceX (stock)",
+   "date": "Jun 2026",
+   "post_money": "$60bn",
+   "revenue": "about $2.6bn annualised",
+   "multiple": "about 23x",
+   "label": "REPORTED",
+   "source": {
+    "label": "Tech-Insider",
+    "url": "https://tech-insider.org/cursor-60-billion-valuation-anysphere-ai-coding-2026/"
+   }
+  },
+  {
+   "company": "Cognition",
+   "round": "Series E (>$2bn)",
+   "date": "Sep 2026",
+   "post_money": "$48bn",
+   "revenue": "about $900M ARR",
+   "multiple": "about 53x",
+   "label": "REPORTED",
+   "source": {
+    "label": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/09/08/ai-coding-startup-cognition-raises-2b-at-48b-valuation-as-revenue-nears-900m/"
+   }
+  },
+  {
+   "company": "Harvey",
+   "round": "$550M",
+   "date": "Sep 2026",
+   "post_money": "$15.5bn",
+   "revenue": ">$400M ARR",
+   "multiple": "about 39x",
+   "label": "HARD / REPORTED",
+   "source": {
+    "label": "Harvey",
+    "url": "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence"
+   }
+  },
+  {
+   "company": "Lovable",
+   "round": "$400M",
+   "date": "Aug 2026",
+   "post_money": "$13.3bn",
+   "revenue": "about $600M run-rate",
+   "multiple": "about 22x",
+   "label": "REPORTED",
+   "source": {
+    "label": "Dealroom",
+    "url": "https://dealroom.co/news/144597-lovable-raises-400m-at-13-3b-valuation-eyes-600m-revenue-run-rate/"
+   }
+  },
+  {
+   "company": "Mistral",
+   "round": "Series D (€3bn)",
+   "date": "Sep 2026",
+   "post_money": ">€21bn",
+   "revenue": "targets >€1bn by end-2026",
+   "multiple": "about 21x fwd",
+   "label": "REPORTED",
+   "source": {
+    "label": "Euronews",
+    "url": "https://www.euronews.com/2026/09/08/mistral-ai-raises-record-3-billion-in-samsung-led-funding-round"
+   }
+  },
+  {
+   "company": "Perplexity",
+   "round": "Talks (not closed)",
+   "date": "Aug 2026",
+   "post_money": ">$30bn target ($20bn last)",
+   "revenue": ">$750M ARR",
+   "multiple": "27-40x",
+   "label": "REPORTED",
+   "source": {
+    "label": "ValueAddVC",
+    "url": "https://valueaddvc.com/blog/perplexity-ai-valuation-revenue-2026-23b-450m-arr"
+   }
+  },
+  {
+   "company": "Thinking Machines",
+   "round": "Series A talks",
+   "date": "Sep 2026",
+   "post_money": "$40bn pre (talks)",
+   "revenue": "$100M to a few hundred M",
+   "multiple": "about 100-400x",
+   "label": "REPORTED",
+   "source": {
+    "label": "Dealroom",
+    "url": "https://dealroom.co/news/148714-thinking-machines-lab-in-talks-for-1b-series-a-at-40b-valuation/"
+   }
+  },
+  {
+   "company": "Safe Superintelligence",
+   "round": "about $5bn (Nvidia)",
+   "date": "Jul 2026",
+   "post_money": "$32bn",
+   "revenue": "$0, no product",
+   "multiple": "n/m",
+   "label": "REPORTED",
+   "source": {
+    "label": "ai2.work / Bloomberg",
+    "url": "https://ai2.work/blog/safe-superintelligence-raises-5b-with-no-product-and-no-revenue"
+   }
+  },
+  {
+   "company": "Reflection AI",
+   "round": "about $2.5bn talks",
+   "date": "Mar 2026",
+   "post_money": "$25bn pre target",
+   "revenue": "n/d",
+   "multiple": "n/m",
+   "label": "REPORTED",
+   "source": {
+    "label": "domain-b",
+    "url": "https://www.domain-b.com/technology/artificial-intelligence/reflection-ai-25-billion-valuation-jpmorgan-nvidia"
+   }
+  },
+  {
+   "company": "Physical Intelligence",
+   "round": "≥$1bn talks",
+   "date": "Oct 2026",
+   "post_money": "about $20bn (about 2x May)",
+   "revenue": "none disclosed",
+   "multiple": "n/m",
+   "label": "REPORTED",
+   "source": {
+    "label": "AI Weekly / Bloomberg",
+    "url": "https://aiweekly.co/alerts/physical-intelligence-lines-up-1b-round-at-20b-nearly-doubling-may-valuation"
+   }
+  },
+  {
+   "company": "Skild AI",
+   "round": "about $1.4bn (SoftBank)",
+   "date": "Jan 2026",
+   "post_money": ">$14bn",
+   "revenue": "about $30M",
+   "multiple": "about 470x",
+   "label": "HARD",
+   "source": {
+    "label": "BusinessWire",
+    "url": "https://www.businesswire.com/news/home/20260114335623/en"
+   }
+  },
+  {
+   "company": "Ineffable Intelligence",
+   "round": "Seed $1.1bn",
+   "date": "2026",
+   "post_money": "$5.1bn",
+   "revenue": "$0",
+   "multiple": "n/m",
+   "label": "REPORTED",
+   "source": {
+    "label": "ValueAddVC: billion-dollar seeds",
+    "url": "https://valueaddvc.com/pulse/billion-dollar-seed-rounds-2026-analysis"
+   }
+  },
+  {
+   "company": "Periodic Labs",
+   "round": "Seed $300M → talks",
+   "date": "Sep 2025 → Mar 2026",
+   "post_money": "$1.3bn → about $7bn (talks)",
+   "revenue": "n/d",
+   "multiple": "n/m",
+   "label": "REPORTED",
+   "source": {
+    "label": "Dealroom",
+    "url": "https://dealroom.co/news/127042-periodic-labs-eyes-7b-valuation-fivefold-jump-in-six-months/"
+   }
+  },
+  {
+   "company": "Mirendil",
+   "round": "Seed $200M; Series A $1bn",
+   "date": "Jun → Nov 2026",
+   "post_money": "$1bn seed; A undisclosed (about $5bn in talks)",
+   "revenue": "pre-revenue",
+   "multiple": "n/m",
+   "label": "REPORTED",
+   "source": {
+    "label": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/06/25/mirendil-raises-200m-speed-scientific-research-ai/"
+   }
+  }
+ ],
+ "public": {
+  "summary": "\"Crashing\" is right for AI infrastructure and semis; the broad market had a sharp correction rather than a crash. From the 6 Oct records to 19 Nov, the S&P 500 fell 8.2% (still +4.8% YTD) and the Nasdaq about 13.5%. Nvidia fell 29% and CoreWeave about 65% from its high. The causes were rates (10-year above 5%, PPI 6.5%, a December hike priced), doubts about AI capex returns and the debt funding it, credit stress (record Oracle CDS, CoreWeave bonds at distressed levels), the midterms (anti-data-centre governors won), and Jensen Huang's resignation. It was not an earnings recession: 84% of S&P companies beat Q3. Through it all, Anthropic priced above range and closed +17% on day one.",
+  "moves": [
+   {
+    "asset": "S&P 500",
+    "move": "−8.2%",
+    "period": "6 Oct → 19 Nov (7,175.83)",
+    "note": "Six straight losses to 19 Nov; still +4.8% YTD",
+    "source": {
+     "label": "AP via La Nación",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-11192026-nid19112026/"
+    }
+   },
+   {
+    "asset": "Nasdaq Composite",
+    "move": "≈ −13.5%",
+    "period": "6 Oct → 19 Nov (23,879)",
+    "note": "In correction; −5.5% on 5 Nov alone",
+    "source": {
+     "label": "Open Magazine",
+     "url": "https://openthemagazine.com/technology/quick-take-why-did-the-nasdaq-fall-55"
+    }
+   },
+   {
+    "asset": "Nvidia",
+    "move": "−29.4%",
+    "period": "$239.24 (6 Oct) → $168.89 (10 Nov)",
+    "note": "About −$1.7tn; CEO resigned 11-12 Nov",
+    "source": {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/?p=3187751"
+    }
+   },
+   {
+    "asset": "CoreWeave",
+    "move": "≈ −65%",
+    "period": "from high to about $30bn market cap",
+    "note": "Bonds yield 15-16%; 5y CDS above 1,000bp in Oct",
+    "source": {
+     "label": "TIKR",
+     "url": "https://tikr.com/blog/coreweave-debt-yields-16"
+    }
+   },
+   {
+    "asset": "AMD",
+    "move": "−17.3% in a day",
+    "period": "5 Nov",
+    "note": "Further −7.7% on 19 Nov (short report)",
+    "source": {
+     "label": "AP market wrap",
+     "url": ""
+    }
+   },
+   {
+    "asset": "Oracle",
+    "move": "CDS record 288bp",
+    "period": "Oct 14-15",
+    "note": "BBB-; OpenAI is about half of $638bn RPO",
+    "source": {
+     "label": "Yahoo Finance / S&P GMI",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ai-credit-default-insurance-costs-140727215.html"
+    }
+   },
+   {
+    "asset": "Meta",
+    "move": "−7.2% in a day",
+    "period": "22 Oct",
+    "note": "Q3 free cash flow −$2.1bn; capex $135-145bn",
+    "source": {
+     "label": "Business Today",
+     "url": ""
+    }
+   },
+   {
+    "asset": "Anthropic (ANT)",
+    "move": "+17%",
+    "period": "IPO $83 → $97.17 (19 Nov)",
+    "note": "Opened $111.50; record $81.3bn raised",
+    "source": {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo"
+    }
+   }
+  ],
+  "timeline": [
+   {
+    "date": "Jul 2026",
+    "event": "S&P cuts Oracle to BBB-; forecasts a ~$42bn FY27 free-cash-flow deficit."
+   },
+   {
+    "date": "Sep 2026",
+    "event": "OpenAI pushes its IPO to 2027 at the earliest; Oura, SB Energy and Holtec pull or postpone IPOs."
+   },
+   {
+    "date": "6 Oct",
+    "event": "Record highs for the S&P 500, Nasdaq and Nvidia."
+   },
+   {
+    "date": "14-15 Oct",
+    "event": "CoreWeave −15%, Oracle −9%; Oracle CDS record; CoreWeave bonds at about 77c."
+   },
+   {
+    "date": "22 Oct",
+    "event": "Meta −7% on capex guidance; negative free cash flow."
+   },
+   {
+    "date": "26 Oct",
+    "event": "Anthropic files its S-1 publicly: H1 revenue $16.3bn, about $417bn of future compute payments."
+   },
+   {
+    "date": "2 Nov",
+    "event": "Mega bond day: Oracle $10bn debt + $10bn equity, Microsoft $25bn, Alphabet €6bn."
+   },
+   {
+    "date": "3 Nov",
+    "event": "Midterms: Democrats take Congress; anti-data-centre governors win in TX and GA."
+   },
+   {
+    "date": "5 Nov",
+    "event": "Worst day since Apr 2025: S&P −4.4%, Nasdaq −5.5%, AMD −17%, Nvidia −9%."
+   },
+   {
+    "date": "11-12 Nov",
+    "event": "Nvidia CEO Jensen Huang resigns; stock hits a 52-week low; Nebius −16%."
+   },
+   {
+    "date": "13-16 Nov",
+    "event": "PPI 6.5% y/y; December Fed hike priced; semis −5%+ on 16 Nov."
+   },
+   {
+    "date": "18-19 Nov",
+    "event": "Anthropic prices at $83 (above range), closes +17%; S&P posts its 6th straight loss."
+   }
+  ],
+  "transmission": [
+   "IPO channel (strongest): leaders can still list at a premium, but the long tail was pulled or postponed, so late-stage companies wait longer and crossover funds price to the IPO.",
+   "Debt channel: neoclouds, data-centre developers and GPU-backed borrowers face 15%+ yields or secured-only debt. They need more equity, customer prepayments or smaller plans.",
+   "Rates channel: a 10-year above 5% raises discount rates for long-duration equity, which mechanically lowers fair-value marks on 2025-26 late-stage rounds.",
+   "Public-comps channel: with Nvidia −29% and CoreWeave −65%, private infrastructure and semis marks look stretched. Expect structure first (ratchets, senior preferences), headline down rounds later.",
+   "LP channel: fewer distributions plus lower public portfolios mean fewer re-ups for 2027 vintages, which hits non-leaders and new managers.",
+   "Counter-evidence: mega-rounds still cleared on 20 Nov (no down or flat rounds that day), and strategic or state capital is filling gaps for leaders."
+  ]
+ },
+ "parallels": [
+  {
+   "episode": "British Railway Mania",
+   "years": "1844-1850",
+   "what": "Parliament authorised thousands of miles of new lines; shares bought on small deposits and calls. The network got built, but the share prices collapsed from 1847.",
+   "drawdown": "Railway shares roughly halved (general history)",
+   "lesson": "Transformational infrastructure can be built by investors who lose money building it. The asset survives; the first financiers don't.",
+   "sources": []
+  },
+  {
+   "episode": "US railroads",
+   "years": "1870s-1890s",
+   "what": "Repeated overbuild and panics (1873, 1893). Roughly half of track built in peak periods was eventually abandoned (Kedrosky). By 1900 railroads were about 62% of US market cap, about what tech is today.",
+   "drawdown": "Waves of receiverships; much track abandoned",
+   "lesson": "Concentration in one sector can last decades if the sector is truly central, but the overbuilt periods still destroyed capital.",
+   "sources": [
+    {
+     "label": "Derek Thompson / Kedrosky",
+     "url": "https://www.derekthompson.org/p/yes-ai-is-a-bubble-there-is-no-question"
+    }
+   ]
+  },
+  {
+   "episode": "Radio and RCA",
+   "years": "1920s-1932",
+   "what": "Radio was the 'AI' of the 1920s: real mass adoption and real revenue growth. RCA became the hottest stock of the decade.",
+   "drawdown": "RCA about −97% (1929-32, general history)",
+   "lesson": "Real adoption does not protect a price paid at the peak. RCA's business survived; peak buyers waited decades.",
+   "sources": []
+  },
+  {
+   "episode": "Dot-com and telecom",
+   "years": "1995-2002",
+   "what": "Traffic forecasts of 'doubling every 100 days' (reality 75-150%/yr) drove a fibre build funded with debt and vendor financing. WorldCom ($107bn of assets) and Global Crossing went bankrupt; about 97.5% of long-haul fibre was dark by 2002.",
+   "drawdown": "Nasdaq −78% (5,048 → 1,114); 15 years to recover. Cisco took about 25 years",
+   "lesson": "1999-2001 VC vintages returned 0.89-1.00x TVPI; 1995-97 returned 2.9-6.2x. Google, Salesforce and Facebook were built or bought cheaply after the bust.",
+   "sources": [
+    {
+     "label": "Kiplinger: lessons of the tech bubble",
+     "url": "https://www.kiplinger.com/article/investing/t058-c016-s002-3-lessons-for-investors-from-the-tech-bubble.html"
+    },
+    {
+     "label": "CA vintage returns via NVCA",
+     "url": "https://rss.globenewswire.com/news-release/2010/02/01/1305832/0/en/Venture-Capital-Industry-Sees-Further-Deterioration-of-10-Year-Returns.html"
+    }
+   ]
+  },
+  {
+   "episode": "The 2020-22 venture/growth bubble",
+   "years": "2020-2024",
+   "what": "$329.9bn of US VC in 2021 (double 2020), Tiger backing 118 companies in five months, cloud multiples near 27x. The 2022 hikes broke it.",
+   "drawdown": "Nasdaq −35%, ARKK −78%, cloud EV/revenue about 27x → 4.8x; down rounds 5% → 20%; shutdowns 769 (2023) → 966 (2024)",
+   "lesson": "Late stage took the reset (Series C −40%), early stage held up. 2021 funds: only 25% have any DPI. 2016-19 vintages that sold into the peak did best.",
+   "sources": [
+    {
+     "label": "NVCA 2021",
+     "url": "https://nvca.org/press_releases/u-s-venture-capital-soars-to-new-highs-in-2021/"
+    },
+    {
+     "label": "Carta 2021 fund DPI",
+     "url": "https://carta.com/data/2021-venture-funds-dpi/"
+    }
+   ]
+  },
+  {
+   "episode": "Perez: installation → turning point → deployment",
+   "years": "Framework",
+   "what": "Each technological revolution has a frenzied, financially driven installation phase that ends in a crash; the real productivity gains and the best returns come in the deployment phase that follows. Marks: 'inflection bubbles' leave useful infrastructure but still destroy investors' wealth.",
+   "drawdown": "—",
+   "lesson": "AI looks like late installation: real technology, local bubble dynamics. Be the deployment-phase buyer, of the companies that use cheap compute, and of distressed assets after the turn.",
+   "sources": [
+    {
+     "label": "Howard Marks: Is it a bubble?",
+     "url": "https://www.oaktreecapital.com/docs/default-source/memos/is-it-a-bubble.pdf"
+    },
+    {
+     "label": "arXiv review (May 2026)",
+     "url": "https://arxiv.org/html/2606.01575"
+    }
+   ]
+  }
+ ],
+ "structure": {
+  "summary": "On dollars, the frontier market is already a duopoly. On usage, it is multi-model and price-deflating fast. Spend is concentrated but not locked in: value accrues to a handful of labs and to the toll-keepers (Nvidia, hyperscalers), while the median application company fights falling switching costs and labs moving up the stack.",
+  "points": [
+   {
+    "title": "Duopoly on enterprise dollars",
+    "body": "Menlo (an Anthropic investor) puts 2026 enterprise LLM API spend at Anthropic 55%, OpenAI 31%, Google 9%. Two labs hold 86% of spend, up from about 50% for the top three in 2023."
+   },
+   {
+    "title": "But no lock-in",
+    "body": "Builders use 3.3 model providers on average (Anthropic 81%, OpenAI 71%, Google 50%; ICONIQ). Share can move fast: OpenAI fell from 50% (2023) to 27% (2025)."
+   },
+   {
+    "title": "Lab economics are improving but still thin",
+    "body": "Anthropic 2025 gross margin about 40% (10 points below plan); compute about 55% of revenue in H1 2026, but adjusted operating margin +10%. OpenAI gross margin 39% (Q1 2026) with a $12.3bn Q2 operating loss."
+   },
+   {
+    "title": "Price per unit of intelligence falls about 10x a year",
+    "body": "Cost at constant capability falls about 10-13x a year (a16z, Epoch). Demand is price-inelastic: a 10% price cut lifts usage only 0.5-0.7% (OpenRouter). Revenue must come from new use cases (agents are 80% of OpenRouter tokens, up 37x), not price cuts."
+   },
+   {
+    "title": "Labs moving up the stack",
+    "body": "Claude Code + Codex are $24bn of a $34bn coding market (Menlo). The February 'SaaSpocalypse' took about $285bn off software values. Any app whose value is 'the model plus a UI' is exposed."
+   },
+   {
+    "title": "Where apps can win",
+    "body": "Apps priced against labour, not software budgets (legal, clinical documentation, support), with proprietary workflow and data: Harvey, Abridge, Sierra. Elad Gil: most other AI companies should consider selling within 12-18 months."
+   }
+  ],
+  "open_weight": [
+   "Capability gap: open-weight models trail the frontier by about 4 months on average in 2026 (Epoch). Kimi K2.6 ties GPT-5.5 on SWE-Bench Pro; DeepSeek-V4-Pro is about 12x cheaper at comparable benchmarks.",
+   "Tokens vs dollars: open weights are about 19% of enterprise tokens but only about 4% of enterprise spend (Menlo); on developer platforms Chinese open models hit 56-61% of OpenRouter tokens. Highly disruptive to price, small so far to frontier-lab dollars.",
+   "Who benefits: application companies with cost-sensitive workloads (better gross margins) and anyone selling into the long tail. Who loses: undifferentiated mid-tier labs and inference resellers.",
+   "Risk to the bull case: Apollo's Torsten Slok flags that a shift to cheap Chinese open weights plus falling token prices could slow the revenue payoff that justifies the capex.",
+   "Net: frontier pricing holds for the hardest, highest-value work (coding agents, enterprise reasoning). Everything a 4-month-old model can do is becoming a commodity, which is why the duopoly's share of dollars can coexist with collapsing prices."
+  ]
+ },
+ "voices": [
+  {
+   "who": "Menlo Ventures",
+   "firm": "State of GenAI in the Enterprise",
+   "date": "Dec 2025 / Nov 2026",
+   "view": "Boom, not bubble",
+   "quote": "signaling a boom versus a bubble",
+   "url": "https://menlovc.com/perspective/2025-the-state-of-generative-AI-in-the-enterprise/"
+  },
+  {
+   "who": "Martin Casado",
+   "firm": "a16z",
+   "date": "Dec 2025",
+   "view": "Early cycle",
+   "quote": "This feels like 1996 (episode title; still early in the cycle)",
+   "url": "https://a16z.com/podcast/why-a16zs-martin-casado-believes-the-ai-boom-still-has-years-to-run/"
+  },
+  {
+   "who": "Vinod Khosla",
+   "firm": "Khosla Ventures",
+   "date": "Nov 2025",
+   "view": "Valuations frothy, demand real",
+   "quote": "Most AI startups will lose money, but more money will be made than lost",
+   "url": "https://officechai.com/ai/most-ai-startups-will-lose-money-but-more-money-will-be-made-than-lost-vinod-khosla"
+  },
+  {
+   "who": "Josh Wolfe",
+   "firm": "Lux Capital",
+   "date": "Nov 2025",
+   "view": "Overbuild will hurt investors",
+   "quote": "gloriously useful for society and brutally destructive for many investors funding it",
+   "url": "https://www.luxcapital.com/news/lux-quarter-3-2025-report"
+  },
+  {
+   "who": "David Cahn",
+   "firm": "Sequoia",
+   "date": "Jul 2026",
+   "view": "Revenue gap widening",
+   "quote": "About $1.5tn of 2026 infrastructure spend needs about $3tn of revenue (the '$3 trillion question')",
+   "url": "https://techcrunch.com/2026/07/09/can-ai-answer-the-3-trillion-question/"
+  },
+  {
+   "who": "Peter Thiel",
+   "firm": "Founders Fund",
+   "date": "Oct 2025",
+   "view": "Bubbly, but concentrating",
+   "quote": "more than a nothing burger, and it's less than the total transformation",
+   "url": "https://fortune.com/2026/03/10/peter-thiel-nvidia-shares-sold-apple-microsoft-ai-bubble/"
+  },
+  {
+   "who": "Bill Gurley",
+   "firm": "Benchmark (ex-GP)",
+   "date": "Mar 2026",
+   "view": "Reset coming",
+   "quote": "One day, I just think we trip and run out of money",
+   "url": "https://fortune.com/2026/03/17/is-ai-bubble-bill-gurley-run-out-of-money/"
+  },
+  {
+   "who": "Josh Kushner",
+   "firm": "Thrive Capital",
+   "date": "Aug 2026",
+   "view": "Discipline",
+   "quote": "Not every exceptional company is a great investment at every price",
+   "url": "https://techcrunch.com/2026/08/14/thrives-joshua-kushner-chides-silicon-valley-vcs-over-ai-euphoria/"
+  },
+  {
+   "who": "Elad Gil",
+   "firm": "Solo GP",
+   "date": "Apr 2026",
+   "view": "Consolidation; sell",
+   "quote": "Most AI companies should consider exiting in the next 12-18 months",
+   "url": "https://blog.eladgil.com/p/random-thoughts-while-gazing-at-the"
+  },
+  {
+   "who": "Sarah Guo",
+   "firm": "Conviction",
+   "date": "Aug 2026",
+   "view": "Many investors will lose",
+   "quote": "hope that's not us",
+   "url": "https://www.the-ai-corner.com/p/sarah-guo-conviction-ai-thesis"
+  },
+  {
+   "who": "Coatue",
+   "firm": "East Meets West",
+   "date": "2025",
+   "view": "Early industrial revolution",
+   "quote": "Nasdaq P/E about 28x vs about 90x in 2000; 'AI Abundance' above 66% odds",
+   "url": "https://www.thevccorner.com/p/coatue-ai-report-18-charts"
+  },
+  {
+   "who": "Howard Marks",
+   "firm": "Oaktree",
+   "date": "Dec 2025",
+   "view": "Inflection bubble likely",
+   "quote": "moderate, selective, prudent (neither all-in nor all-out)",
+   "url": "https://www.oaktreecapital.com/docs/default-source/memos/is-it-a-bubble.pdf"
+  },
+  {
+   "who": "Michael Cembalest",
+   "firm": "J.P. Morgan AM",
+   "date": "Jan 2026",
+   "view": "Not a bubble; 10-15% correction risk",
+   "quote": "OpenAI is 'arguably the biggest individual corporate risk' to the AI story",
+   "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/smothering-heights-amv.pdf"
+  },
+  {
+   "who": "Azeem Azhar",
+   "firm": "Exponential View",
+   "date": "Nov 2025",
+   "view": "Boom, not bubble, for now",
+   "quote": "Three or more red gauges would mean bubble; industry strain already red",
+   "url": "https://fortune.com/2025/11/13/ai-boom-bubble-bust-dot-com-azeem-azhar/"
+  },
+  {
+   "who": "Ruchir Sharma",
+   "firm": "Rockefeller International",
+   "date": "Dec 2025",
+   "view": "Bubble (all four 'O's)",
+   "quote": "overinvestment, overvaluation, over-ownership, over-leverage; rates the likely trigger",
+   "url": "https://www.aol.com/articles/ai-boom-4-classic-bubble-162051907.html"
+  }
+ ],
+ "debate": {
+  "bull": [
+   "Demand is real: enterprise AI spend about $177bn in 2026 (5.4x), 55% from new budgets, agent tokens up 37x (Menlo).",
+   "Revenue ramps are unprecedented and audited: Anthropic about 14x YoY in H1 2026; OpenAI + Anthropic run-rate about $30bn → about $105bn in about 8 months.",
+   "Unit costs fall about 10x a year, widening app margins (ICONIQ 45% → 53-59%) and unlocking new use cases.",
+   "Public valuations are about half the dot-com peak; the build is mostly funded by the most profitable companies on earth.",
+   "Market structure supports pricing power at the frontier: two labs hold 86% of enterprise API dollars.",
+   "Vertical AI prices against labour, a far larger pool than software budgets."
+  ],
+  "bear": [
+   "The revenue gap is widening: about $1.5tn of 2026 infrastructure needs about $3tn of revenue (Cahn); capex/revenue about 6-7x vs about 4x for telecom in 2000.",
+   "Funding is shifting from cash to debt: >$330bn of high-grade AI bonds in 2026, SPVs, record Oracle CDS, CoreWeave at distressed yields.",
+   "GPUs depreciate in 2-3 years but are booked at 5-6; a 3-year life cuts hyperscaler EPS 6-7% (Oracle about 17%).",
+   "Pre-product froth: 29 neolabs raised $23bn with <35% shipping; $1bn+ seeds at $5-12bn.",
+   "Median revenue quality is weak: AI-native median GRR 40%, gross margins 45-55%, labs moving into apps.",
+   "Macro trigger in place: 10-year above 5%, Fed hike priced, IPO window narrowing, political pushback on data centres."
+  ]
+ },
+ "scenarios": [
+  {
+   "name": "Selective reset (base case)",
+   "odds": "≈ 50%",
+   "what": "Leaders keep compounding and public AI leaders correct 10-20% then stabilise. Non-leaders hit a wall in 2027: flat or structured rounds, labs and hyperscalers buy teams (acquihires), and shutdowns rise in 2027-28 as 2025-26 bridges run out. 2025-26 late-stage marks get written down 30-50%. Seed and Series A in non-AI and industrial themes barely move.",
+   "signposts": [
+    "Down rounds back above 20% (Carta)",
+    "Neolab acquihires",
+    "Secondary discounts on 2025-26 vintages widen past 25%",
+    "Hyperscaler capex guidance flat for 2027"
+   ],
+   "implication": "Keep pacing. Build a seed-manager programme now; reserve capital for discounted secondaries and Series A/B co-invests in 2027."
+  },
+  {
+   "name": "2022-style break",
+   "odds": "≈ 30%",
+   "what": "Rates and credit force a capex cut. A neocloud or data-centre developer defaults, spreads gap wider, and the IPO window shuts beyond 1-2 names. Late-stage AI multiples compress 50-70% (as cloud did, 27x → 5x). Pre-product labs with less than 2 years of runway fail or sell. Public AI leaders −30-40%. Leaders survive on cash (Anthropic held $131.7bn).",
+   "signposts": [
+    "CoreWeave or Oracle credit event",
+    "Capex guidance cut by 2+ hyperscalers",
+    "Anthropic/OpenAI growth below +25% QoQ",
+    "Tech IG spreads above 150bp"
+   ],
+   "implication": "The best vintage of the decade starts here, as 2002-04 and 2009-12 did. Have dry powder and manager relationships ready, and buy distressed compute and infrastructure, not peak builders."
+  },
+  {
+   "name": "Melt-up continues",
+   "odds": "≈ 20%",
+   "what": "Inflation cools, the Fed pauses, OpenAI lists in 2027 above $1tn, and AI revenue keeps tripling. Frothy pockets inflate further; neolabs reprice up again. This delays rather than removes the reset, and makes it bigger.",
+   "signposts": [
+    "10-year back below 4.5%",
+    "OpenAI IPO filed publicly",
+    "More $1bn+ seeds",
+    "Down rounds below 10%"
+   ],
+   "implication": "Don't chase. Take liquidity where offered (secondaries, IPO lock-up expiries) and keep entry discipline; the 2021 lesson is that the last 12 months of a melt-up produce the worst vintage."
+  }
+ ],
+ "prognosis": [
+  {
+   "segment": "Frontier leaders (Anthropic, OpenAI)",
+   "view": "Survive and keep growing; equity risk is multiple compression (20x → 10-12x) if growth slows, not failure. Prefer the listed or secondary route to new private rounds.",
+   "read": "warm"
+  },
+  {
+   "segment": "Pre-product neolabs ($1-40bn)",
+   "view": "Most will not raise the next round at a step-up. Expect acquihires by the big labs, flat rounds with heavy structure, and a few breakouts. A $1bn+ seed needs a $100bn outcome to return 100x.",
+   "read": "hot"
+  },
+  {
+   "segment": "AI apps at 30-100x ARR",
+   "view": "Category winners grow into the price; the median compresses toward 8-15x as growth normalises and labs compete. Many will sell to labs or incumbents.",
+   "read": "hot"
+  },
+  {
+   "segment": "Neoclouds, data centres, GPU-backed credit",
+   "view": "Most exposed: refinancing at 15%+, 2-3 year asset lives, political pushback. Expect consolidation and distressed sales, where the next buyer earns the returns.",
+   "read": "hot"
+  },
+  {
+   "segment": "Robotics foundation models and humanoids",
+   "view": "Priced on option value (Skild about 470x revenue; Physical Intelligence about $20bn with no disclosed revenue). Components and supply chain are cheaper and less crowded.",
+   "read": "hot"
+  },
+  {
+   "segment": "Non-AI venture and 2021 'zombie' unicorns",
+   "view": "Already reset: about 59% secondary discounts, sales at 70-90% below peak (Airtable, Miro, Brex). A source of discounted secondaries.",
+   "read": "cool"
+  },
+  {
+   "segment": "Seed and Series A in deep tech and industrial themes",
+   "view": "Sanely priced at $12-35M post in the middle of the range; Series A is the expensive step. Best risk/reward if you control the follow-on.",
+   "read": "ok"
+  }
+ ],
+ "early": {
+  "summary": "Your Anthropic point is the right lesson. Anthropic's May 2021 Series A was about $550-620M (REPORTED, Forge data); today it is about $1.5tn. But that was an outlier entered before the category had a name. The repeatable version is to buy at the median seed price ($12-35M post) in themes where capital is still flat or falling while the fundamentals strengthen, through specialist seed managers, and to keep the right to follow on. Neros (a Cantos-led pre-seed) reached $2.5bn and Hadrian (about a $10M seed in 2021) $7.9bn; both were entered at under $50M.",
+  "themes": [
+   {
+    "theme": "Quantum sensing and PNT (positioning, navigation, timing)",
+    "why_now": "GPS jamming and denial in every conflict; defence demand",
+    "tam": "Quantum $60-100bn by 2035; only about 10% of quantum VC goes to sensing (McKinsey 2026)",
+    "hype": "early",
+    "entry": "Pre-seed/seed $2-5M rounds; valuations n/d",
+    "examples": "Dirac Labs, Delta.g, SBQuantum, DeteQt",
+    "gps": "Boost VC, Main Sequence, defence specialists"
+   },
+   {
+    "theme": "Fusion picks-and-shovels (components, fuel cycle)",
+    "why_now": "$4.5bn raised in 12 months to reactor builders, who need suppliers",
+    "tam": "$14.2bn raised to date by 56 fusion companies (FIA)",
+    "hype": "early",
+    "entry": "Seed about $6M rounds",
+    "examples": "Marathon Fusion ($5.9M seed; letters of intent with CFS and Helion), Realta",
+    "gps": "Lowercarbon, 1517 Fund, BEV, Playground"
+   },
+   {
+    "theme": "Critical minerals, refining and recycling",
+    "why_now": "China refines about 70% of supply; investment fell 9% in 2025 (lithium about −40%)",
+    "tam": "Strategic (IEA GCMO 2026)",
+    "hype": "early",
+    "entry": "Seeds $10-20M rounds",
+    "examples": "Still Bright ($18.7M seed), Phoenix Tailings",
+    "gps": "SOSV, BEV, Material Impact, Lowercarbon"
+   },
+   {
+    "theme": "Synthetic biology and biomanufacturing",
+    "why_now": "Post-2021 bust reset prices; biotech pre-seed caps below average (Carta)",
+    "tam": "$2-4tn a year of direct impact by 2030-40 (McKinsey MGI)",
+    "hype": "early",
+    "entry": "Series A $10-15M rounds",
+    "examples": "Cauldron, Pow.bio, Syntax Bio",
+    "gps": "SOSV/IndieBio, DCVC Bio, Amplify Bio"
+   },
+   {
+    "theme": "Robotics components and supply chain (US/EU)",
+    "why_now": "Nearly every robot maker still sources screws, reducers and motors from China (Morgan Stanley)",
+    "tam": "Humanoids about $5tn by 2050 including supply chain (Morgan Stanley)",
+    "hype": "early",
+    "entry": "Seed about $60M post (Antioch) vs $1.1bn for model companies",
+    "examples": "Antioch ($8.5M seed at $60M), Anvil",
+    "gps": "Eclipse, Root, Boost, Khosla"
+   },
+   {
+    "theme": "Water and PFAS treatment",
+    "why_now": "PFAS ('forever chemicals') regulation forces spend",
+    "tam": "Not sourced",
+    "hype": "early",
+    "entry": "Seeds up to about $25M rounds",
+    "examples": "Oxyle, Vital Lyfe, Sequestro",
+    "gps": "n/d"
+   },
+   {
+    "theme": "Defence components and counter-drone",
+    "why_now": "Ukraine lessons; Pentagon mass-drone procurement",
+    "tam": "Platforms already priced (Anduril $61bn)",
+    "hype": "mid",
+    "entry": "Pre-seed $2-7M rounds, but top YC names now at $200M+",
+    "examples": "Mara ($7M pre-seed), Stendr, Surtr, Mutable Tactics",
+    "gps": "Cantos, Harpoon, Shield, a16z speedrun"
+   },
+   {
+    "theme": "Grid hardware (transformers, power electronics)",
+    "why_now": "Transformer demand exceeded supply by 38%; lead times up to 5 years",
+    "tam": "Transformers €87bn → €123bn (2025-35, McKinsey)",
+    "hype": "mid",
+    "entry": "Series A rounds $38-60M; solid-state transformers already late",
+    "examples": "Heron Power, DG Matrix",
+    "gps": "a16z American Dynamism, BEV, Playground"
+   },
+   {
+    "theme": "Photonics and post-Moore interconnect",
+    "why_now": "Copper limits at AI scale",
+    "tam": "Co-packaged optics about $0.1bn → $39bn by 2030 (TrendForce)",
+    "hype": "mid",
+    "entry": "Seed €4-16M rounds",
+    "examples": "ncodin, Aylight, Xscape",
+    "gps": "PhotonVentures, Elaia, Playground"
+   },
+   {
+    "theme": "Geothermal (tooling and subsurface)",
+    "why_now": "Next-gen cost could fall about 80% to about $50/MWh by 2035 (IEA); Fervo's IPO is the proof point",
+    "tam": "About $1tn of investment by 2035 (IEA)",
+    "hype": "mid",
+    "entry": "Seed in tooling and sensing; developers already Series B+",
+    "examples": "Fervo (IPO about $7.4bn), Mazama, Quaise, Zanskar",
+    "gps": "DCVC, BEV, Lowercarbon"
+   },
+   {
+    "theme": "Space and in-orbit services",
+    "why_now": "Launch costs, defence demand",
+    "tam": "Space economy $1.8tn by 2035 (WEF/McKinsey)",
+    "hype": "mid",
+    "entry": "Early rounds $7-30M",
+    "examples": "Starfish Space ($7M 2021 → about $110M Series B 2026)",
+    "gps": "Shield, Boost, NFX, Cantos"
+   },
+   {
+    "theme": "AI-native services roll-ups",
+    "why_now": "Retiring owners; AI lifts services margins",
+    "tam": "US services '$6tn+' vs about $370bn software (General Catalyst)",
+    "hype": "mid",
+    "entry": "Seed/A $6-28M rounds",
+    "examples": "Multiplier, Numica, Limetax",
+    "gps": "General Catalyst, Ribbit, Lightspeed"
+   },
+   {
+    "theme": "AI for science, autonomous labs",
+    "why_now": "Lab automation and model progress",
+    "tam": "Not sourced",
+    "hype": "late",
+    "entry": "Avoid at seed: $300M seed at $1.3bn → about $7bn talks (Periodic)",
+    "examples": "Periodic Labs, Mirendil, Lila",
+    "gps": "Mega-funds"
+   },
+   {
+    "theme": "Humanoids and robot foundation models",
+    "why_now": "Physical AI narrative",
+    "tam": "As above",
+    "hype": "late",
+    "entry": "$1bn+ seeds (Walden $1.1bn), Skild about 470x revenue",
+    "examples": "Physical Intelligence, Skild, Figure",
+    "gps": "Mega-funds"
+   }
+  ],
+  "gps": [
+   {
+    "firm": "Cantos",
+    "stage": "Pre-seed and seed (leads)",
+    "check": "$1.5-4M; Fund IV $70M (2026)",
+    "entry": "Under $30M typical (ESTIMATE)",
+    "examples": "Led Neros's pre-seed → $2.5bn Series C (Aug 2026)",
+    "thesis": "Aerospace, defence, nuclear, bio, advanced manufacturing",
+    "url": "https://www.tectonicdefense.com/first-look-cantos-raises-70m-fund-iv/"
+   },
+   {
+    "firm": "Harpoon Ventures",
+    "stage": "Pre-seed and seed; Black Flag programme",
+    "check": "Fund IV $155M (Jun 2026)",
+    "entry": "n/d",
+    "examples": "Alta Ares, MATERIAL; moving into component suppliers",
+    "thesis": "Defence, operator and veteran team",
+    "url": "https://www.tectonicdefense.com/harpoon-ventures-raises-155m-fourth-fund/"
+   },
+   {
+    "firm": "Boost VC",
+    "stage": "Pre-seed deep tech",
+    "check": "Deep Tech Fund 4 $87.65M; about 150 startups",
+    "entry": "n/d (pre-seed)",
+    "examples": "Reported DPI: Fund 1 2.15x, Fund 2 4.35x",
+    "thesis": "Nuclear, genetics, space, quantum, robotics",
+    "url": "https://inforcapital.com/funds/boost-vc-deep-tech-fund-4/"
+   },
+   {
+    "firm": "SOSV (HAX, IndieBio)",
+    "stage": "Pre-seed deep tech",
+    "check": "Up to $550K; Fund V $306M, 60% reserved for follow-ons",
+    "entry": "Formula pricing (low)",
+    "examples": "Still Bright ($18.7M seed)",
+    "thesis": "Climate, health, hardware",
+    "url": "https://sosv.com/programs/"
+   },
+   {
+    "firm": "Not Boring Capital",
+    "stage": "Seed",
+    "check": "$0.5-1M for 1-5%",
+    "entry": "About $10-100M post (ESTIMATE)",
+    "examples": "Atomic AI, Melonfrost, Jaza",
+    "thesis": "'Hard startups', about 50% atoms",
+    "url": "https://www.notboring.co/p/announcing-not-boring-capital-fund"
+   },
+   {
+    "firm": "Root Ventures",
+    "stage": "Seed",
+    "check": "Fund IV $190M (Nov 2025)",
+    "entry": "n/d",
+    "examples": "n/d",
+    "thesis": "Hard tech, technical founders",
+    "url": "https://www.newcomer.co/p/exclusive-root-ventures-raises-190"
+   },
+   {
+    "firm": "Susa Ventures",
+    "stage": "Pre-seed and seed",
+    "check": "$0.5-5M; Fund V $175M",
+    "entry": "n/d",
+    "examples": "2-3 deals per partner a year",
+    "thesis": "Concentrated, selective seed",
+    "url": "https://susaventures.substack.com/p/susa-ventures-v-175m-for-seed-stage"
+   },
+   {
+    "firm": "Construct Capital",
+    "stage": "Seed and Series A",
+    "check": "Fund III $300M",
+    "entry": "n/d",
+    "examples": "Early backer of Hadrian (about $10M seed 2021 → $7.9bn 2026)",
+    "thesis": "Manufacturing, transport, defence",
+    "url": "https://techcrunch.com/2025/03/31/construct-capital-raises-300m-fund-for-defense-and-manufacturing-tech"
+   },
+   {
+    "firm": "Shield Capital",
+    "stage": "Seed to Series B",
+    "check": "Debut fund (about $125M)",
+    "entry": "n/d",
+    "examples": "Pillar Security $9M seed; Starfish Space Series B",
+    "thesis": "National security",
+    "url": "https://shieldcap.com/newsroom/pillar-security-raises-9m-in-seed-funding-to-tackle-ai-specific-cyber-threats"
+   },
+   {
+    "firm": "Seedcamp (+ Select)",
+    "stage": "Pre-seed and seed (Europe/US)",
+    "check": "About $1M first cheque; Select $3-5M; $320M total (Jun 2026)",
+    "entry": "European seed pricing",
+    "examples": "Fluidstack",
+    "thesis": "Capital-efficient models",
+    "url": "https://techcrunch.com/2026/06/22/seedcamp-raises-320m-for-its-new-fund-to-expand-its-us-footprint/"
+   },
+   {
+    "firm": "Air Street Capital",
+    "stage": "Seed to growth (solo GP)",
+    "check": "$0.5-15M; Fund III $232M",
+    "entry": "n/d",
+    "examples": "Black Forest Labs, ElevenLabs (earlier funds)",
+    "thesis": "AI-first, Europe and North America",
+    "url": "https://techcrunch.com/2026/03/23/air-street-becomes-one-of-the-largest-solo-vcs-in-europe-with-232m-fund/"
+   },
+   {
+    "firm": "Playground Global",
+    "stage": "Seed and Series A",
+    "check": "Fund IV $475M",
+    "entry": "n/d",
+    "examples": "Vertical Semiconductor",
+    "thesis": "Compute, GaN power, superconductors, nuclear",
+    "url": "https://playground.vc/playground-blogs/playground-global-announces-475-million-fund-iv"
+   },
+   {
+    "firm": "DCVC",
+    "stage": "Seed and Series A",
+    "check": "n/d",
+    "entry": "n/d",
+    "examples": "Circularity Fuels $7M seed (Nov 2026); Kanvas Bio $48M A",
+    "thesis": "Deep tech, bio, computation-first",
+    "url": "https://www.dcvc.com/news-insights/dcvc-2026-q2-update"
+   },
+   {
+    "firm": "Lowercarbon",
+    "stage": "Seed to growth",
+    "check": "Fusion Fund II raising",
+    "entry": "n/d",
+    "examples": "CFS, Princeton Stellarators, Xcimer",
+    "thesis": "Climate, fusion",
+    "url": "https://news.bgov.com/private-equity/chris-saccas-venture-firm-is-raising-a-second-fusion-fund"
+   },
+   {
+    "firm": "Y Combinator / a16z speedrun / South Park Commons",
+    "stage": "Fixed-price pre-seed programmes",
+    "check": "YC $500K; speedrun $500K for 10%; SPC $400K for 7%",
+    "entry": "About $2-6M implied post (ESTIMATE)",
+    "examples": "Top YC S26 names now at $175-200M+ (froth at the top)",
+    "thesis": "Generalist, heavy AI; speedrun incl. defence",
+    "url": "https://speedrun.a16z.com/the-deal"
+   }
+  ],
+  "entry_rules": [
+   "Seed: the middle half of 2026 seed rounds priced at $12-35M post (Carta); median $19.7M. Above the 90th percentile ($79M) you are paying for hype.",
+   "Hardware seed median pre-money is $27.2M, but Series A jumps to $108M pre: budget reserves to keep your share through the expensive step.",
+   "Series A: non-AI about $55M post, applied AI about $65M (Carta, Q1 2026). Foundation-model Series A at $300M+ is a different asset class.",
+   "Outcome maths (rule of thumb): at $25M post with about 50% dilution to exit, a 10x needs about a $500M exit; at a $1bn seed you need $20bn+. Ask which outcome is plausible, not which is possible.",
+   "Growth stage: compare to listed leaders. If Anthropic trades at about 20-25x revenue growing 3x+, a private AI app at 50x+ growing 2x is the expensive asset. Discipline: pay no more than the leader's multiple unless growth is clearly higher.",
+   "Prefer themes where capital is flat or falling while fundamentals improve (minerals −9%, quantum sensing about 10% of quantum dollars, biomanufacturing post-bust)."
+  ]
+ },
+ "playbook": [
+  {
+   "title": "Pace commitments; don't front-load",
+   "body": "The vintages right after a peak are the worst: 1999-2001 at 0.89-1.00x TVPI, 2021 with only 25% of funds showing any DPI. Commit evenly through 2026-28 so that you own the 2027-28 reset vintages."
+  },
+  {
+   "title": "Barbell the AI exposure",
+   "body": "Get frontier exposure through the listed leader (Anthropic is now public) or secondaries at a discount, not new private rounds in neolabs or late-stage AI apps at 6.6x the non-AI price."
+  },
+  {
+   "title": "Build a seed-specialist programme now",
+   "body": "8-15 specialist seed managers ($50-350M funds) whose cheque sizes force $12-35M entries. Emerging-manager fundraising is at a multi-year low (211 vs 927 in 2022), so terms and access are good."
+  },
+  {
+   "title": "Negotiate co-invest at the first step-up",
+   "body": "Seed entries under $50M are the asset; the institutional ticket fits at Series A/B through Select or opportunity vehicles (Seedcamp Select, Amplify Select). Put co-invest rights in the side letter."
+  },
+  {
+   "title": "Buy the 2021 hangover",
+   "body": "2021-vintage secondaries trade at about 59% discounts; many companies are real and growing. Run a secondary sleeve for proven non-AI and AI-adjacent companies at less than half their last price."
+  },
+  {
+   "title": "Keep dry powder for distressed infrastructure",
+   "body": "If credit breaks (Oracle, CoreWeave, data-centre SPVs), the next owners of compute and power assets earn the returns, as Level 3 did with dark fibre after 2001. Prepare relationships with credit and secondary funds."
+  },
+  {
+   "title": "Underwrite with 3-year GPU lives",
+   "body": "In any compute-heavy deal or GPU-backed credit, haircut depreciation to 3 years and stress refinancing at 15%. If it still works, it works."
+  },
+  {
+   "title": "Time themes by capital flow, not narrative",
+   "body": "Lean into themes where funding is flat or falling while fundamentals strengthen. Exit or avoid themes with $300M+ seeds or Series A → B steps under 12 months."
+  }
+ ],
+ "signposts": [
+  "Hyperscaler capex vs operating cash flow (above 100% = funded by debt) and 2027 guidance",
+  "Oracle and CoreWeave CDS; tech investment-grade spreads (108bp now; above 150bp = stress)",
+  "10-year yield and the December Fed decision",
+  "Anthropic and OpenAI quarterly growth (Anthropic Q3 +47% QoQ; below +25% would reset leaders' multiples)",
+  "Down-round share (Carta 13% now; above 20% confirms a reset) and bridge-round share (32% of Series A)",
+  "Secondary discounts on 2025-26 vintages (0-5% now; above 25% = repricing)",
+  "Count of $100M+ seeds and neolab acquihires",
+  "Open-weight share of enterprise spend (about 4% now; a jump would hit lab pricing)",
+  "IPO pipeline: OpenAI timing, pulled deals, ANT price vs $83",
+  "Startup shutdowns (966 in 2024) and emerging-manager fund closes"
+ ],
+ "sources": [
+  {
+   "label": "Anthropic S-1 analysis (HackerNoon)",
+   "url": "https://hackernoon.com/anthropics-s-1-shows-$163b-in-half-year-revenue-a-900percent-nrr-and-an-$807b-loss-that-mostly-isnt"
+  },
+  {
+   "label": "Nasdaq / Motley Fool on ANT",
+   "url": "https://www.nasdaq.com/articles/why-anthropic-stock-and-down-today"
+  },
+  {
+   "label": "Dealroom: 29 neolabs",
+   "url": "https://dealroom.co/news/163490-29-ai-neolabs-have-raised-23b-most-have-nothing-to-sell/"
+  },
+  {
+   "label": "Tunguz: AI ARR multiples",
+   "url": "https://tomtunguz.com/ai-harness-arr-multiples/"
+  },
+  {
+   "label": "ChartMogul: AI churn wave",
+   "url": "https://chartmogul.com/reports/saas-retention-the-ai-churn-wave/"
+  },
+  {
+   "label": "PitchBook-NVCA Q2 2026",
+   "url": "https://pitchbook.brightspotcdn.com/0d/6f/a177ca2443a1a687153e0346a4f5/q2-2026-pitchbook-nvca-venture-monitor.pdf"
+  },
+  {
+   "label": "Carta Q3 2026",
+   "url": "https://carta.com/data/state-of-private-markets-q3-2026-full-report/"
+  },
+  {
+   "label": "Cahn via TechCrunch",
+   "url": "https://techcrunch.com/2026/07/09/can-ai-answer-the-3-trillion-question/"
+  },
+  {
+   "label": "Bloomberg via The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/11/04/ai-sparks-new-wave-of-big-tech-bond-sales"
+  },
+  {
+   "label": "JPM Cembalest, Smothering Heights",
+   "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/smothering-heights-amv.pdf"
+  },
+  {
+   "label": "TNW on PitchBook Q2",
+   "url": "https://thenextweb.com/news/pitchbook-q2-2026-megadeals-87-percent-us-venture-vintage-discount"
+  },
+  {
+   "label": "SiliconANGLE on PitchBook Q3",
+   "url": "https://siliconangle.com/?p=849755"
+  },
+  {
+   "label": "Anthropic",
+   "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation"
+  },
+  {
+   "label": "TechCrunch",
+   "url": "https://techcrunch.com/2026/05/28/anthropic-raises-65-billion-nears-1t-valuation-ahead-of-ipo/"
+  },
+  {
+   "label": "Al Jazeera / Reuters",
+   "url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo"
+  },
+  {
+   "label": "Bloomberg Tax",
+   "url": "https://news.bloombergtax.com/private-equity/openai-third-quarter-revenue-soars-nearly-50-to-10-billion"
+  },
+  {
+   "label": "Tech-Insider",
+   "url": "https://tech-insider.org/cursor-60-billion-valuation-anysphere-ai-coding-2026/"
+  },
+  {
+   "label": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/09/08/ai-coding-startup-cognition-raises-2b-at-48b-valuation-as-revenue-nears-900m/"
+  },
+  {
+   "label": "Harvey",
+   "url": "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence"
+  },
+  {
+   "label": "Dealroom",
+   "url": "https://dealroom.co/news/144597-lovable-raises-400m-at-13-3b-valuation-eyes-600m-revenue-run-rate/"
+  },
+  {
+   "label": "Euronews",
+   "url": "https://www.euronews.com/2026/09/08/mistral-ai-raises-record-3-billion-in-samsung-led-funding-round"
+  },
+  {
+   "label": "ValueAddVC",
+   "url": "https://valueaddvc.com/blog/perplexity-ai-valuation-revenue-2026-23b-450m-arr"
+  },
+  {
+   "label": "Dealroom",
+   "url": "https://dealroom.co/news/148714-thinking-machines-lab-in-talks-for-1b-series-a-at-40b-valuation/"
+  },
+  {
+   "label": "ai2.work / Bloomberg",
+   "url": "https://ai2.work/blog/safe-superintelligence-raises-5b-with-no-product-and-no-revenue"
+  },
+  {
+   "label": "domain-b",
+   "url": "https://www.domain-b.com/technology/artificial-intelligence/reflection-ai-25-billion-valuation-jpmorgan-nvidia"
+  },
+  {
+   "label": "AI Weekly / Bloomberg",
+   "url": "https://aiweekly.co/alerts/physical-intelligence-lines-up-1b-round-at-20b-nearly-doubling-may-valuation"
+  },
+  {
+   "label": "BusinessWire",
+   "url": "https://www.businesswire.com/news/home/20260114335623/en"
+  },
+  {
+   "label": "ValueAddVC: billion-dollar seeds",
+   "url": "https://valueaddvc.com/pulse/billion-dollar-seed-rounds-2026-analysis"
+  },
+  {
+   "label": "Dealroom",
+   "url": "https://dealroom.co/news/127042-periodic-labs-eyes-7b-valuation-fivefold-jump-in-six-months/"
+  },
+  {
+   "label": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/06/25/mirendil-raises-200m-speed-scientific-research-ai/"
+  },
+  {
+   "label": "AP via La Nación",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-11192026-nid19112026/"
+  },
+  {
+   "label": "Open Magazine",
+   "url": "https://openthemagazine.com/technology/quick-take-why-did-the-nasdaq-fall-55"
+  },
+  {
+   "label": "TechCrunch",
+   "url": "https://techcrunch.com/?p=3187751"
+  },
+  {
+   "label": "TIKR",
+   "url": "https://tikr.com/blog/coreweave-debt-yields-16"
+  },
+  {
+   "label": "Yahoo Finance / S&P GMI",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ai-credit-default-insurance-costs-140727215.html"
+  },
+  {
+   "label": "Derek Thompson / Kedrosky",
+   "url": "https://www.derekthompson.org/p/yes-ai-is-a-bubble-there-is-no-question"
+  },
+  {
+   "label": "Kiplinger: lessons of the tech bubble",
+   "url": "https://www.kiplinger.com/article/investing/t058-c016-s002-3-lessons-for-investors-from-the-tech-bubble.html"
+  },
+  {
+   "label": "CA vintage returns via NVCA",
+   "url": "https://rss.globenewswire.com/news-release/2010/02/01/1305832/0/en/Venture-Capital-Industry-Sees-Further-Deterioration-of-10-Year-Returns.html"
+  },
+  {
+   "label": "NVCA 2021",
+   "url": "https://nvca.org/press_releases/u-s-venture-capital-soars-to-new-highs-in-2021/"
+  },
+  {
+   "label": "Carta 2021 fund DPI",
+   "url": "https://carta.com/data/2021-venture-funds-dpi/"
+  },
+  {
+   "label": "Howard Marks: Is it a bubble?",
+   "url": "https://www.oaktreecapital.com/docs/default-source/memos/is-it-a-bubble.pdf"
+  },
+  {
+   "label": "arXiv review (May 2026)",
+   "url": "https://arxiv.org/html/2606.01575"
+  },
+  {
+   "label": "State of GenAI in the Enterprise",
+   "url": "https://menlovc.com/perspective/2025-the-state-of-generative-AI-in-the-enterprise/"
+  },
+  {
+   "label": "a16z",
+   "url": "https://a16z.com/podcast/why-a16zs-martin-casado-believes-the-ai-boom-still-has-years-to-run/"
+  },
+  {
+   "label": "Khosla Ventures",
+   "url": "https://officechai.com/ai/most-ai-startups-will-lose-money-but-more-money-will-be-made-than-lost-vinod-khosla"
+  },
+  {
+   "label": "Lux Capital",
+   "url": "https://www.luxcapital.com/news/lux-quarter-3-2025-report"
+  },
+  {
+   "label": "Founders Fund",
+   "url": "https://fortune.com/2026/03/10/peter-thiel-nvidia-shares-sold-apple-microsoft-ai-bubble/"
+  },
+  {
+   "label": "Benchmark (ex-GP)",
+   "url": "https://fortune.com/2026/03/17/is-ai-bubble-bill-gurley-run-out-of-money/"
+  },
+  {
+   "label": "Thrive Capital",
+   "url": "https://techcrunch.com/2026/08/14/thrives-joshua-kushner-chides-silicon-valley-vcs-over-ai-euphoria/"
+  },
+  {
+   "label": "Solo GP",
+   "url": "https://blog.eladgil.com/p/random-thoughts-while-gazing-at-the"
+  },
+  {
+   "label": "Conviction",
+   "url": "https://www.the-ai-corner.com/p/sarah-guo-conviction-ai-thesis"
+  },
+  {
+   "label": "East Meets West",
+   "url": "https://www.thevccorner.com/p/coatue-ai-report-18-charts"
+  },
+  {
+   "label": "Exponential View",
+   "url": "https://fortune.com/2025/11/13/ai-boom-bubble-bust-dot-com-azeem-azhar/"
+  },
+  {
+   "label": "Rockefeller International",
+   "url": "https://www.aol.com/articles/ai-boom-4-classic-bubble-162051907.html"
+  },
+  {
+   "label": "Cantos",
+   "url": "https://www.tectonicdefense.com/first-look-cantos-raises-70m-fund-iv/"
+  },
+  {
+   "label": "Harpoon Ventures",
+   "url": "https://www.tectonicdefense.com/harpoon-ventures-raises-155m-fourth-fund/"
+  },
+  {
+   "label": "Boost VC",
+   "url": "https://inforcapital.com/funds/boost-vc-deep-tech-fund-4/"
+  },
+  {
+   "label": "SOSV (HAX, IndieBio)",
+   "url": "https://sosv.com/programs/"
+  },
+  {
+   "label": "Not Boring Capital",
+   "url": "https://www.notboring.co/p/announcing-not-boring-capital-fund"
+  },
+  {
+   "label": "Root Ventures",
+   "url": "https://www.newcomer.co/p/exclusive-root-ventures-raises-190"
+  },
+  {
+   "label": "Susa Ventures",
+   "url": "https://susaventures.substack.com/p/susa-ventures-v-175m-for-seed-stage"
+  },
+  {
+   "label": "Construct Capital",
+   "url": "https://techcrunch.com/2025/03/31/construct-capital-raises-300m-fund-for-defense-and-manufacturing-tech"
+  },
+  {
+   "label": "Shield Capital",
+   "url": "https://shieldcap.com/newsroom/pillar-security-raises-9m-in-seed-funding-to-tackle-ai-specific-cyber-threats"
+  },
+  {
+   "label": "Seedcamp (+ Select)",
+   "url": "https://techcrunch.com/2026/06/22/seedcamp-raises-320m-for-its-new-fund-to-expand-its-us-footprint/"
+  },
+  {
+   "label": "Air Street Capital",
+   "url": "https://techcrunch.com/2026/03/23/air-street-becomes-one-of-the-largest-solo-vcs-in-europe-with-232m-fund/"
+  },
+  {
+   "label": "Playground Global",
+   "url": "https://playground.vc/playground-blogs/playground-global-announces-475-million-fund-iv"
+  },
+  {
+   "label": "DCVC",
+   "url": "https://www.dcvc.com/news-insights/dcvc-2026-q2-update"
+  },
+  {
+   "label": "Lowercarbon",
+   "url": "https://news.bgov.com/private-equity/chris-saccas-venture-firm-is-raising-a-second-fusion-fund"
+  },
+  {
+   "label": "Y Combinator / a16z speedrun / South Park Commons",
+   "url": "https://speedrun.a16z.com/the-deal"
+  },
+  {
+   "label": "Menlo Ventures 2026 enterprise AI report",
+   "url": "https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_enterprise_ai_report-2026-110326.pdf"
+  },
+  {
+   "label": "ICONIQ State of AI 2026 (SaaStr summary)",
+   "url": "https://saastr.com/the-builders-economy-10-metrics-from-iconiqs-newest-2026-state-of-ai-report"
+  },
+  {
+   "label": "Crunchbase: largest AI seed rounds",
+   "url": "https://news.crunchbase.com/venture/data-largest-seed-rounds-ai-startups/"
+  },
+  {
+   "label": "Epoch: open vs closed capability gap",
+   "url": "https://epoch.ai/data-insights/open-closed-eci-gap"
+  },
+  {
+   "label": "OpenRouter State of AI",
+   "url": "https://openrouter.ai/state-of-ai"
+  },
+  {
+   "label": "Wing VC: China's open-weight takeover",
+   "url": "https://www.wing.vc/content/chinas-open-weight-takeover"
+  },
+  {
+   "label": "Sequoia: AI's $600B question",
+   "url": "https://www.sequoiacap.com/article/ais-600b-question/"
+  },
+  {
+   "label": "Goldman Sachs: Gen AI too much spend?",
+   "url": "https://www.goldmansachs.com/insights/top-of-mind/gen-ai-too-much-spend-too-little-benefit"
+  },
+  {
+   "label": "Bain 2025 Technology Report",
+   "url": "https://www.bain.com/about/media-center/press-releases/20252/$2-trillion-in-new-revenue-needed-to-fund-ais-scaling-trend---bain--companys-6th-annual-global-technology-report/"
+  },
+  {
+   "label": "S&P Global MI: The price of intelligence",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/08/the-price-of-intelligence"
+  },
+  {
+   "label": "Carta: down rounds 2023",
+   "url": "https://carta.com/data/linkedin-down-rounds-19-percent-2023/"
+  },
+  {
+   "label": "TechCrunch: startup shutdowns 2024",
+   "url": "https://techcrunch.com/2025/01/26/2025-will-likely-be-another-brutal-year-of-failed-startups-data-suggests"
+  },
+  {
+   "label": "Cambridge Associates: are venture returns about to cycle?",
+   "url": "https://www.cambridgeassociates.com/insight/are-venture-returns-about-to-cycle/"
+  },
+  {
+   "label": "DataCenterDynamics: Anthropic S-1",
+   "url": "https://datacenterdynamics.com/en/news/anthropic-files-s-1-for-ipo-with-417bn-in-compute-commitments"
+  },
+  {
+   "label": "Dealroom: Anthropic Series A",
+   "url": "https://dealroom.co/news/145208-anthropics-124m-series-a-came-almost-entirely-from-tech-founders-not-vcs/"
+  },
+  {
+   "label": "Carta Q1 2026 (seed IQR)",
+   "url": "https://carta.com/data/state-of-private-markets-q1-2026-full-report/"
+  }
+ ]
+}
