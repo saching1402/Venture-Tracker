@@ -10,7 +10,7 @@ Context for AI assistants working on this repo. Keep it current.
 
 ## Data model
 - `Manager` (slug id, AUM, stages, focus_areas, performance text + label, funds, key people)
-- `Company` (slug id, valuation + label/date/basis, revenue/ARR + metric/date/label, growth, profitability, `legacy`, `valuation_stale`, derived `step_up_x`, `ev_rev_x`, `first_mark_*`)
+- `Company` (slug id, `created_at` = entered the tracker (backfilled from the first 'added' ChangeEvent / first snapshot), valuation + label/date/basis, revenue/ARR + metric/date/label, growth, profitability, `legacy`, `valuation_stale`, derived `step_up_x`, `ev_rev_x`, `first_mark_*`)
 - `ValuationRound` (date `YYYY-MM`, round, post-money $bn, lead)
 - `Position` (manager ↔ company; first year, entry round, lead; derived entry mark + markup)
 - `Snapshot`, `ChangeEvent`, `WatchItem` (per user)
@@ -63,6 +63,7 @@ All money is **USD billions** (float). Dates are `YYYY-MM` or `YYYY-MM-DD` strin
 
 ## Conventions
 - All data endpoints require JWT (`IsAuthenticated`). Import/export require `X-Import-Token` or staff.
+- Company list rows carry `added_on`, `updated_on` (latest of change log, profile, investor sweep) and `last_change`; the Companies tab has Added / Updated columns, a 'changed in last 7/30 days' filter, a remembered sort choice, a 'New' badge (≤14 days) and a last-7-days banner.
 - Frontend loads the full manager + company lists once into Zustand; detail drawers fetch via React Query. Hash routes: `#managers`, `#companies`, `#gp-<id>`, `#co-<id>`.
 - Frontend calls the API same-origin at `/api/v1` unless `VITE_API_URL` is set at build time.
 - Without `SECRET_KEY`, production derives a stable key from `DATABASE_URL` (all gunicorn workers must share one key).

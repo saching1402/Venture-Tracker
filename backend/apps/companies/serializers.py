@@ -7,7 +7,7 @@ LIST_FIELDS = [
     'latest_valuation_usd_bn', 'valuation_date', 'valuation_label', 'valuation_stale', 'legacy',
     'first_mark_date', 'step_up_x', 'revenue_usd_bn', 'revenue_metric', 'revenue_date', 'ev_rev_x',
     'growth', 'profitability', 'total_raised_usd_bn', 'founded', 'tracked_gp_ids', 'other_investors',
-    'research_status', 'added_via',
+    'research_status', 'added_via', 'added_on', 'updated_on', 'last_change',
 ]
 
 
@@ -20,8 +20,34 @@ class CompanyListSerializer(serializers.ModelSerializer):
         model = Company
         fields = LIST_FIELDS
 
+    added_on = serializers.SerializerMethodField()
+    updated_on = serializers.SerializerMethodField()
+    last_change = serializers.SerializerMethodField()
+
     def get_tracked_gp_ids(self, obj: Company) -> list[str]:
         return sorted(p.manager.slug for p in obj.positions.all())
+
+    # "When was this added / last updated?" come from the change log (snapshot imports, refreshes, sweeps, manual adds),
+    # plus profile and investor-sweep timestamps. Annotated in CompanyViewSet.get_queryset; empty when not annotated.
+    def get_added_on(self, obj: Company) -> str:
+        d = getattr(obj, 'first_added', None) or (obj.created_at.date() if obj.created_at else None)
+        return d.isoformat() if d else ''
+
+    def get_updated_on(self, obj: Company) -> str:
+        dates = [getattr(obj, 'last_event', None)]
+        dates += [t.date() for t in (obj.profile_updated_at, obj.investors_updated_at) if t]
+        dates = [d for d in dates if d]
+        return max(dates).isoformat() if dates else self.get_added_on(obj)
+
+    def get_last_change(self, obj: Company) -> str:
+        last = getattr(obj, 'last_event', None)
+        if last and last.isoformat() == self.get_updated_on(obj):
+            return (getattr(obj, 'last_event_detail', '') or getattr(obj, 'last_event_type', '') or '')[:160]
+        if obj.investors_updated_at and obj.investors_updated_at.date().isoformat() == self.get_updated_on(obj):
+            return 'Investor list updated'
+        if obj.profile_updated_at and obj.profile_updated_at.date().isoformat() == self.get_updated_on(obj):
+            return 'Business profile updated'
+        return ''
 
 
 class RoundSerializer(serializers.ModelSerializer):

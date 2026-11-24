@@ -1,5 +1,6 @@
 """Portfolio companies, their priced rounds, and tracked-manager positions."""
 from django.db import models
+from django.utils import timezone
 
 from apps.managers.models import Manager
 
@@ -44,6 +45,8 @@ class Company(models.Model):
     research_status = models.CharField(max_length=12, blank=True, help_text='queued / running / failed while auto-research is in progress')
     added_via = models.CharField(max_length=12, default='snapshot', help_text='"user" when added in the app; never removed by snapshot imports')
     updated_at = models.DateTimeField(auto_now=True)
+    created_at = models.DateTimeField(default=timezone.now, null=True, blank=True, db_index=True,
+                                      help_text='When the company first entered the tracker')
 
     managers = models.ManyToManyField(Manager, through='Position', related_name='companies')
 

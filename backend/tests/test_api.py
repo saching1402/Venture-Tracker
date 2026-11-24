@@ -109,3 +109,14 @@ def test_upsert_companies(db, settings):
     r2 = c.post('/api/v1/import/companies/', body, content_type='application/json', HTTP_X_IMPORT_TOKEN='tok').json()
     assert r2['updated'] == ['newco'] and r2['positions_added'] == 0 and r2['rounds_added'] == 0
     assert c.get('/api/v1/companies/newco/', HTTP_X_IMPORT_TOKEN='tok').status_code in (200, 401)
+
+
+def test_company_list_added_and_updated(seeded, auth):
+    from apps.tracking.models import ChangeEvent
+    co = Company.objects.order_by('slug').first()
+    ChangeEvent.objects.create(date='2026-11-20', company=co, company_name=co.name, type='valuation', from_value=1, to_value=2,
+                               detail='Valuation $1bn → $2bn')
+    rows = {r['id']: r for r in Client().get('/api/v1/companies/?page_size=5000', **auth).json()['results']}
+    r = rows[co.slug]
+    assert r['added_on'] and r['updated_on'] == '2026-11-20' and 'Valuation' in r['last_change']
+    assert all('added_on' in x and 'updated_on' in x for x in rows.values())

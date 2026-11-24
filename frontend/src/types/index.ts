@@ -104,6 +104,11 @@ export interface CompanyRow {
   other_investors: string[]
   research_status: ResearchStatus
   added_via: string
+  /** YYYY-MM-DD the company entered the tracker */
+  added_on: string
+  /** YYYY-MM-DD of the latest change (change log, profile, investor sweep) */
+  updated_on: string
+  last_change: string
 }
 
 export interface Round { date: string; round: string; post_money_usd_bn: number | null; lead: string }

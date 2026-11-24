@@ -30,6 +30,12 @@ class CompanyViewSet(viewsets.ReadOnlyModelViewSet):
     def get_queryset(self):
         positions = Prefetch('positions', queryset=Position.objects.select_related('manager'))
         qs = Company.objects.prefetch_related(positions)
+        if self.action == 'list':
+            from django.db.models import Max, Min, OuterRef, Q, Subquery
+            from apps.tracking.models import ChangeEvent
+            last = ChangeEvent.objects.filter(company=OuterRef('pk')).order_by('-date', '-id')
+            qs = qs.annotate(first_added=Min('changes__date', filter=Q(changes__type='added')), last_event=Max('changes__date'),
+                             last_event_type=Subquery(last.values('type')[:1]), last_event_detail=Subquery(last.values('detail')[:1]))
         if self.action == 'retrieve':
             qs = qs.prefetch_related('rounds')
         return qs.distinct()
